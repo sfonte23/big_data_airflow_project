@@ -17,5 +17,5 @@ with DAG(
 
     transform = BashOperator(
         task_id='transform_json_to_bronze',
-        bash_command='python scripts/transform_bronze.py',
+        bash_command='python scripts/load_bronze.py',
     )
