@@ -15,7 +15,7 @@ big_data_airflow_project/
 │   └── transform_gold_dag.py  
 ├── scripts/                 # Scripts Python para geração e transformação dos dados  
 │   ├── generate_data.py  
-│   ├── transform_bronze.py  
+│   ├── load_bronze.py  
 │   ├── transform_silver.py  
 │   └── transform_gold.py  
 ├── data/                    # Dados em diferentes camadas (raw, bronze, silver, gold)  
